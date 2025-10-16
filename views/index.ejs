@@ -1,0 +1,31 @@
+
+
+<!-- const {messages} = require('../routes/indexRouter') -->
+
+
+
+<html>
+    <head>
+        <title>Homepage</title>
+        <link rel="stylesheet" href="/styles.css">
+    </head>
+    <body>
+        <h1>Messages</h1>
+        <p><a href="./new">Form Page</a></p>
+        <ul>
+            <% for(let i = 0; i <messages.length; i++) { %>
+                <li>
+                    <%= messages[i].text %><br>
+                    <%= messages[i].user %><br>
+                    <%= messages[i].added %><br>
+                    <a href="./message/<%= i %>">Open</a>
+                </li>
+            <% } %>
+        </ul>
+    </body>
+</html>
+
+
+    <!-- text: "Hello World!",
+    user: "Charles",
+    added: new Date() -->
